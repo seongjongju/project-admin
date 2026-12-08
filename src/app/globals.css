@@ -91,12 +91,12 @@
   }
 }
 
-/* iOS는 16px 미만 입력창에 포커스하면 화면을 확대한다. */
+/* 모바일 입력 글자 크기(사용자 요청). iOS 확대 방지는 layout viewport 설정으로 처리한다. */
 @media (max-width: 639px) {
-  input.text-ui,
-  select.text-ui,
-  textarea.text-ui {
-    font-size: 16px;
+  input,
+  select,
+  textarea {
+    font-size: 14px;
   }
 }
 

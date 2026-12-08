@@ -42,7 +42,3 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# md
-AGENTS.md*
-WORK_LOG.md*
-기능정의서.md*

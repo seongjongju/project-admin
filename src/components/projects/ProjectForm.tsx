@@ -226,7 +226,7 @@ export default function ProjectForm({
           onChange={(event) => setMemo(event.target.value)}
           rows={3}
           placeholder="필요한 내용을 적어 두세요."
-          className={`${inputBase} mt-1.5 resize-y`}
+          className={`${inputBase} mt-1.5 min-h-[300px] resize-y`}
         />
       </div>
 

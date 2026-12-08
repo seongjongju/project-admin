@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { formatRange } from "@/lib/date";
 import type { Project } from "@/lib/store";
+import LinkifiedText from "@/components/ui/LinkifiedText";
 import { KindBadge } from "./ProjectBadges";
 
 type ProjectDetailProps = {
@@ -61,7 +62,9 @@ export default function ProjectDetail({
 
       <Value>
         {project.memo ? (
-          <span className="whitespace-pre-wrap text-ink/85">{project.memo}</span>
+          <span className="whitespace-pre-wrap text-ink/85">
+            <LinkifiedText text={project.memo} />
+          </span>
         ) : (
           "—"
         )}

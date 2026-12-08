@@ -80,7 +80,7 @@ export default function Modal({ title, onClose, children, wide = false }: ModalP
         tabIndex={-1}
         onKeyDown={handleKeyDown}
         className={`flex max-h-[88dvh] w-full flex-col rounded-t-[4px] border border-line bg-surface outline-none sm:max-h-[calc(100dvh-4rem)] sm:rounded-[2px] ${
-          wide ? "sm:max-w-[min(960px,90vw)]" : "sm:max-w-[480px]"
+          wide ? "sm:max-w-[min(960px,90vw)]" : "sm:max-w-[min(1000px,calc(100vw-3rem))]"
         }`}
       >
         <div className="flex items-start justify-between gap-3 px-5 pt-5 sm:px-6 sm:pt-6">

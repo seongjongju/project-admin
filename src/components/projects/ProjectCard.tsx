@@ -9,6 +9,7 @@ import {
   type ProjectStatus,
   type ScheduleInput,
 } from "@/lib/store";
+import LinkifiedText from "@/components/ui/LinkifiedText";
 import { KindBadge, StatusBadgeMenu } from "./ProjectBadges";
 import ProjectFiles from "./ProjectFiles";
 import ProjectTimeline from "./ProjectTimeline";
@@ -149,7 +150,7 @@ export default function ProjectCard({
                 id={memoId}
                 className="mt-2 whitespace-pre-wrap border-l-2 border-line py-1 pl-3 text-ui text-ink"
               >
-                {project.memo}
+                <LinkifiedText text={project.memo} />
               </p>
             )}
           </div>
